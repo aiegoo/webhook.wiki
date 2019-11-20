@@ -1,3 +1,5 @@
+changed the stuffs aws networks port etc
+
 with the same dns put in place, i changed the port to 80
 replaced the ip address with public dns ec2-52-79-239-222.ap-northeast-2.compute.amazonaws.com
 changed the port to listen to 8000
