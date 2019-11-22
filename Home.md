@@ -1,3 +1,4 @@
+hello again nov 22
 changed the stuffs aws networks port etc
 
 with the same dns put in place, i changed the port to 80
