@@ -85,7 +85,7 @@ Here `cd /root/repos/$1` denotes the path where `git_pull.sh` expects the cloned
 # Step 3
 Set up the webhook by following the steps in the image below
 
-![Add Gitlab Webhook](add_gitlab_webhook.png)
+![Add Gitlab Webhook](https://user-images.githubusercontent.com/56853822/70198756-14fbeb80-1753-11ea-81e9-0a04bba6a838.png)
 
 In this image, the value after `payload`, in this case `gitlabpw` i.e. the name of the repository, becomes $1 in git_pull.sh of the previous step.
 Make sure the target URL and port is correct.
