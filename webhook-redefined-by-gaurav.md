@@ -81,7 +81,7 @@ Instructions on changing it are as follows -
 ```cd /root/repos/$1 && git fetch --all && git checkout --force "origin/master"```
 
 Here `cd /root/repos/$1` denotes the path where `git_pull.sh` expects the cloned repository to be present in a folder denoted by `$1` which is explained in the next step.
-
+![image](https://user-images.githubusercontent.com/42961200/120156471-f7ff8600-c22c-11eb-935e-1252f5044fab.png)
 # Step 3
 Set up the webhook by following the steps in the image below
 
