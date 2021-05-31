@@ -51,7 +51,7 @@ while True:
     time.sleep(60*5)
 ```
 
-[repo link](https://github.com/aiegoo/webhook/git_pull/readme)
+[repo link](https://github.com/aiegoo/webhook/python_pull/readme)
 # Overview
 Here, we need to configure two things (for each clone on slaves) - 
 1. A python server on the client (system which will have the clone of the repository, assuming it is at the IP 54.180.86.51) with a bash script to do 'git pull'
