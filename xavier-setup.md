@@ -1,3 +1,4 @@
+### agx xavier
 /etc/systemd/system/webhook.service
 ```
 After=network.target
@@ -11,6 +12,24 @@ ExecStart=/usr/local/bin/gunicorn --bind 0.0.0.0:8080 --workers 1 wsgi:applicati
 [Install]
 WantedBy=multi-user.target
 ```
+### nlp-mosa
+/etc/systemd/system/gunicorn.servcie
+```
+1   [Unit]
+  1 Description=Gunicorn instance to serve olora
+  2 After=network.target
+  3 
+  4 [Service]
+  5 User=pawan
+  6 Group=www-data
+  7 WorkingDirectory=/home/pawan/olora/sandbox
+  8 Environment="PATH=/home/pawan/olora/venv/bin"
+  9 ExecStart=/home/pawan/olora/sandbox/venv/bin/gunicorn --workers 3 --threads     3 --bind unix:/home/pawan/olora/server/server.sock -m 007 wsgi:application
+ 10 
+ 11 [Install]
+ 12 WantedBy=multi-user.target
+```
+
 
 history of xavier while working on webhook
 ```
