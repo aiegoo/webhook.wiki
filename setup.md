@@ -1,3 +1,6 @@
+
+### following is the tutorial referenced during the git webhook development period.
+
 [do tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-18-04)
 
 ### Introduction
@@ -535,3 +538,26 @@ def telegram(request):
         bot.process_new_updates([update])
     return HttpResponse('')
 ```
+###  For ansible implementation, refer to aiegoo/ansible/projects1
+> ### process ansible on playbooks
+# Install Ansible
+Follow this - https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html 
+
+# Configure
+:one: See config variables in the file playbooks/roles/git_update/defaults/main.yml
+
+GITHUB_BASE_URL
+This is the base URL for the repo. For repos hosted on github.com, this will be 'https://github.com'.
+For a bare repo on, say 52.79.239.222, this will be 'ssh://root@52.79.239.222:'
+For the latter case, make sure you have passwordless ssh auth from that location and don't forget the colon at the end.
+
+GITHUB_REPO_NAME
+This is the complete repo name. For repos hosted on github.com, include the username too, e.g. 'aiegoo/hanuman'
+For bare repos, this is the full path e.g. 'root/repos/project.git'.
+Please note that a '/' is automatically added preceding this value to conjunct correctly with GITHUB_BASE_URL.
+
+GITHUB_LOCALDIR
+Path where the repo should be cloned in the target server
+Default branch to clone
+GITHUB_DEFAULT_BRANCH
+
